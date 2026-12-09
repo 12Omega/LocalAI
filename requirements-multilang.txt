@@ -1,0 +1,195 @@
+# Multi-Language AI Improvement System Requirements
+# Core evaluation, benchmarking, and training data generation
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# CORE DEPENDENCIES
+# ═══════════════════════════════════════════════════════════════════════════════
+
+pyyaml>=6.0.1
+requests>=2.31.0
+httpx>=0.26.0  # Async HTTP client
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# LANGUAGE PARSING - Syntax validation & AST analysis
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# Option 1: tree-sitter (Recommended - fastest, most accurate)
+tree-sitter>=0.21.0
+
+# Pre-built parsers for all languages
+tree-sitter-languages>=1.10.0  # Includes all 34+ languages
+
+# Option 2: Individual parsers (if tree-sitter-languages doesn't work)
+# tree-sitter-python>=0.21.0
+# tree-sitter-javascript>=0.21.0
+# tree-sitter-typescript>=0.21.0
+# tree-sitter-rust>=0.21.0
+# tree-sitter-go>=0.21.0
+# tree-sitter-java>=0.21.0
+# tree-sitter-cpp>=0.21.0
+# tree-sitter-c>=0.21.0
+# tree-sitter-c-sharp>=0.21.0
+
+# Additional parsing tools
+pygments>=2.17.2  # Syntax highlighting & lexing (fallback)
+libcst>=1.1.0  # Python concrete syntax tree
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# CODE QUALITY - Linting & formatting
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# Python
+pylint>=3.0.3
+flake8>=7.0.0
+black>=24.1.1
+autopep8>=2.0.4
+isort>=5.13.2  # Import sorting
+mypy>=1.8.0  # Type checking
+
+# Multi-language
+# prettier>=0.0.7  # JavaScript/TypeScript formatter (optional)
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# TESTING FRAMEWORKS
+# ═══════════════════════════════════════════════════════════════════════════════
+
+pytest>=8.0.0
+pytest-cov>=4.1.0  # Coverage reports
+pytest-xdist>=3.5.0  # Parallel test execution
+pytest-timeout>=2.2.0  # Test timeouts
+pytest-benchmark>=4.0.0  # Performance benchmarking
+hypothesis>=6.98.0  # Property-based testing
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# DATA PROCESSING
+# ═══════════════════════════════════════════════════════════════════════════════
+
+numpy>=1.26.4
+pandas>=2.2.0
+polars>=0.20.0  # Faster alternative to pandas (optional)
+pyarrow>=15.0.0  # Parquet support
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# METRICS & EVALUATION - Code quality scoring
+# ═══════════════════════════════════════════════════════════════════════════════
+
+nltk>=3.8.1
+rouge-score>=0.1.2
+sacrebleu>=2.4.0  # BLEU score for code
+# codebleu>=0.5.0  # Specialized for code (if available)
+
+# Similarity metrics
+rapidfuzz>=3.6.1  # Fast fuzzy string matching
+Levenshtein>=0.23.0  # Edit distance
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# BENCHMARKING - HumanEval, MBPP, MultiPL-E
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# HumanEval (install from GitHub)
+# Install: pip install git+https://github.com/openai/human-eval
+# Or: pip install human-eval
+
+# MultiPL-E datasets
+datasets>=2.17.0  # For loading benchmark datasets
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# MODEL INTEGRATION - Support multiple backends
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# Lightweight ML (inference only, no training)
+transformers>=4.38.0  # HuggingFace models
+# torch>=2.2.0  # Uncomment for local model inference
+# accelerate>=0.27.0  # Uncomment for faster inference
+
+# API clients
+openai>=1.12.0  # OpenAI API
+anthropic>=0.18.0  # Claude API
+# cohere>=5.0.0  # Cohere API (optional)
+
+# Local model servers
+# ollama-python>=0.1.7  # Ollama Python client
+# llama-cpp-python>=0.2.0  # llama.cpp bindings
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# CODE EXECUTION - Safe sandboxing (optional)
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# docker>=7.0.0  # Docker SDK for sandboxed execution
+# kubernetes>=29.0.0  # K8s for distributed execution (optional)
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# UTILITIES - CLI, progress bars, formatting
+# ═══════════════════════════════════════════════════════════════════════════════
+
+tqdm>=4.66.1
+rich>=13.7.0  # Beautiful terminal output
+colorama>=0.4.6  # Cross-platform colored terminal
+tabulate>=0.9.0  # Table formatting
+typer>=0.9.0  # CLI framework
+click>=8.1.7  # CLI building
+prompt-toolkit>=3.0.43  # Interactive CLI
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# CONFIGURATION & VALIDATION
+# ═══════════════════════════════════════════════════════════════════════════════
+
+pydantic>=2.6.1  # Data validation
+pydantic-settings>=2.1.0  # Settings management
+python-dotenv>=1.0.0  # Environment variables
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# LOGGING & MONITORING
+# ═══════════════════════════════════════════════════════════════════════════════
+
+loguru>=0.7.2  # Better logging
+structlog>=24.1.0  # Structured logging (optional)
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# OPTIONAL: Advanced Features (uncomment as needed)
+# ═══════════════════════════════════════════════════════════════════════════════
+
+# Training (move to requirements-unlimited.txt for heavy training)
+# torch>=2.2.0
+# peft>=0.9.0  # LoRA fine-tuning
+# bitsandbytes>=0.42.0  # Quantization
+
+# Distributed computing
+# ray[default]>=2.9.0
+# dask[distributed]>=2024.1.0  # Alternative to Ray
+
+# Experiment tracking
+# wandb>=0.16.0
+# mlflow>=2.10.0
+# tensorboard>=2.16.0
+
+# Advanced NLP
+# spacy>=3.7.2
+# sentence-transformers>=2.3.0
+
+# Database (for caching results)
+# sqlalchemy>=2.0.25
+# redis>=5.0.0
+
+# ═══════════════════════════════════════════════════════════════════════════════
+# PLATFORM-SPECIFIC NOTES
+# ═══════════════════════════════════════════════════════════════════════════════
+#
+# Windows:
+# - tree-sitter-languages may require Visual Studio Build Tools
+# - Use WSL2 for better compatibility with some parsers
+#
+# macOS:
+# - Most packages work out of the box
+# - For M1/M2: Some native ARM wheels available, others run via Rosetta
+#
+# Linux:
+# - Best compatibility with all packages
+# - Recommended for production deployments
+#
+# Installation tiers:
+# 1. Minimal (evaluation only): Core + parsing + benchmarking
+# 2. Standard (+ training data gen): Add all data processing
+# 3. Full (+ model training): Install requirements-unlimited.txt
+#
+# ═══════════════════════════════════════════════════════════════════════════════

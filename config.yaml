@@ -7,7 +7,7 @@ llm:
   endpoint: "http://localhost:11434"
   
   # Model name to use (must be available on your endpoint)
-  model_name: "codellama:13b"
+  model_name: "codellama:7b"
   
   # Temperature for response generation (0.0 = deterministic, 2.0 = very creative)
   temperature: 0.2

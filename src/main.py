@@ -90,16 +90,17 @@ def initialize_components(config: SystemConfig, logger: logging.Logger) -> tuple
     # Initialize LLM Interface
     try:
         logger.debug(f"Connecting to LLM at {config.llm.endpoint} (model: {config.llm.model_name})")
-        llm_interface = LocalLLMInterface(config.llm, logger=logger)
+        llm_interface = LocalLLMInterface(config.llm)
         
-        # Verify LLM is available
-        if not llm_interface.is_available():
+        # Test connection with a simple prompt
+        try:
+            test_response = llm_interface.generate("Test connection")
+            logger.info(f"✓ Connected to local LLM: {config.llm.model_name}")
+        except Exception as e:
             raise ModelUnavailableError(
-                f"Local LLM at {config.llm.endpoint} is not responding. "
+                f"Local LLM at {config.llm.endpoint} is not responding: {str(e)}. "
                 f"Please ensure your LLM server is running."
             )
-        
-        logger.info(f"✓ Connected to local LLM: {config.llm.model_name}")
         
     except ModelUnavailableError:
         raise
@@ -111,9 +112,7 @@ def initialize_components(config: SystemConfig, logger: logging.Logger) -> tuple
     try:
         logger.debug("Initializing file operations...")
         file_ops = FileOperations(
-            root_path=config.project_root,
-            excluded_dirs=config.excluded_directories,
-            logger=logger
+            project_root=config.project_root
         )
         logger.info("✓ File operations initialized")
     except Exception as e:
@@ -124,9 +123,8 @@ def initialize_components(config: SystemConfig, logger: logging.Logger) -> tuple
     try:
         logger.debug("Initializing code search...")
         code_search = CodeSearch(
-            root_path=config.project_root,
-            excluded_dirs=config.excluded_directories,
-            logger=logger
+            project_root=config.project_root,
+            excluded_dirs=set(config.excluded_directories)
         )
         logger.info("✓ Code search initialized")
     except Exception as e:
@@ -137,8 +135,7 @@ def initialize_components(config: SystemConfig, logger: logging.Logger) -> tuple
     try:
         logger.debug("Initializing command executor...")
         command_executor = CommandExecutor(
-            cwd=config.project_root,
-            logger=logger
+            default_cwd=config.project_root
         )
         logger.info("✓ Command executor initialized")
     except Exception as e:
@@ -149,10 +146,8 @@ def initialize_components(config: SystemConfig, logger: logging.Logger) -> tuple
     try:
         logger.debug("Initializing code agent...")
         code_agent = CodeAgent(
-            file_ops=file_ops,
-            code_search=code_search,
-            command_executor=command_executor,
-            logger=logger
+            project_root=config.project_root,
+            excluded_dirs=set(config.excluded_directories)
         )
         logger.info("✓ Code agent initialized")
     except Exception as e:
@@ -162,11 +157,7 @@ def initialize_components(config: SystemConfig, logger: logging.Logger) -> tuple
     # Initialize Context Manager
     try:
         logger.debug("Initializing context manager...")
-        context_manager = ContextManager(
-            root_path=config.project_root,
-            excluded_dirs=config.excluded_directories,
-            logger=logger
-        )
+        context_manager = ContextManager(config)
         
         # Perform initial project scan
         logger.info("Scanning project structure...")
@@ -188,8 +179,7 @@ def initialize_components(config: SystemConfig, logger: logging.Logger) -> tuple
         task_executor = TaskExecutor(
             llm_interface=llm_interface,
             code_agent=code_agent,
-            context_manager=context_manager,
-            logger=logger
+            context_manager=context_manager
         )
         logger.info("✓ Task executor initialized")
     except Exception as e:

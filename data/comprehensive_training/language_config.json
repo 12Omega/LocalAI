@@ -1,0 +1,681 @@
+{
+  "languages": [
+    {
+      "name": "python",
+      "tier": 1,
+      "extensions": [
+        ".py"
+      ],
+      "data_size_gb": 10,
+      "has_treesitter": true,
+      "benchmark_available": true,
+      "priority": 1
+    },
+    {
+      "name": "javascript",
+      "tier": 1,
+      "extensions": [
+        ".js",
+        ".mjs"
+      ],
+      "data_size_gb": 10,
+      "has_treesitter": true,
+      "benchmark_available": true,
+      "priority": 1
+    },
+    {
+      "name": "typescript",
+      "tier": 1,
+      "extensions": [
+        ".ts"
+      ],
+      "data_size_gb": 10,
+      "has_treesitter": true,
+      "benchmark_available": true,
+      "priority": 1
+    },
+    {
+      "name": "java",
+      "tier": 1,
+      "extensions": [
+        ".java"
+      ],
+      "data_size_gb": 10,
+      "has_treesitter": true,
+      "benchmark_available": true,
+      "priority": 1
+    },
+    {
+      "name": "cpp",
+      "tier": 1,
+      "extensions": [
+        ".cpp",
+        ".cc",
+        ".h"
+      ],
+      "data_size_gb": 10,
+      "has_treesitter": true,
+      "benchmark_available": true,
+      "priority": 1
+    },
+    {
+      "name": "c",
+      "tier": 1,
+      "extensions": [
+        ".c",
+        ".h"
+      ],
+      "data_size_gb": 10,
+      "has_treesitter": true,
+      "benchmark_available": true,
+      "priority": 1
+    },
+    {
+      "name": "csharp",
+      "tier": 1,
+      "extensions": [
+        ".cs"
+      ],
+      "data_size_gb": 10,
+      "has_treesitter": true,
+      "benchmark_available": true,
+      "priority": 1
+    },
+    {
+      "name": "go",
+      "tier": 1,
+      "extensions": [
+        ".go"
+      ],
+      "data_size_gb": 10,
+      "has_treesitter": true,
+      "benchmark_available": true,
+      "priority": 1
+    },
+    {
+      "name": "rust",
+      "tier": 1,
+      "extensions": [
+        ".rs"
+      ],
+      "data_size_gb": 10,
+      "has_treesitter": true,
+      "benchmark_available": true,
+      "priority": 1
+    },
+    {
+      "name": "dart",
+      "tier": 4,
+      "extensions": [
+        ".dart"
+      ],
+      "data_size_gb": 3,
+      "has_treesitter": true,
+      "benchmark_available": false,
+      "priority": 2
+    },
+    {
+      "name": "html",
+      "tier": 4,
+      "extensions": [
+        ".html",
+        ".htm"
+      ],
+      "data_size_gb": 2,
+      "has_treesitter": true,
+      "benchmark_available": false,
+      "priority": 2
+    },
+    {
+      "name": "css",
+      "tier": 4,
+      "extensions": [
+        ".css"
+      ],
+      "data_size_gb": 2,
+      "has_treesitter": true,
+      "benchmark_available": false,
+      "priority": 2
+    },
+    {
+      "name": "bash",
+      "tier": 4,
+      "extensions": [
+        ".sh",
+        ".bash"
+      ],
+      "data_size_gb": 2,
+      "has_treesitter": true,
+      "benchmark_available": false,
+      "priority": 2
+    },
+    {
+      "name": "powershell",
+      "tier": 4,
+      "extensions": [
+        ".ps1"
+      ],
+      "data_size_gb": 2,
+      "has_treesitter": false,
+      "benchmark_available": false,
+      "priority": 2
+    },
+    {
+      "name": "sql",
+      "tier": 4,
+      "extensions": [
+        ".sql"
+      ],
+      "data_size_gb": 3,
+      "has_treesitter": true,
+      "benchmark_available": false,
+      "priority": 2
+    },
+    {
+      "name": "julia",
+      "tier": 4,
+      "extensions": [
+        ".jl"
+      ],
+      "data_size_gb": 3,
+      "has_treesitter": true,
+      "benchmark_available": false,
+      "priority": 2
+    },
+    {
+      "name": "solidity",
+      "tier": 4,
+      "extensions": [
+        ".sol"
+      ],
+      "data_size_gb": 2,
+      "has_treesitter": true,
+      "benchmark_available": false,
+      "priority": 2
+    },
+    {
+      "name": "swift",
+      "tier": 1,
+      "extensions": [
+        ".swift"
+      ],
+      "data_size_gb": 10,
+      "has_treesitter": true,
+      "benchmark_available": true,
+      "priority": 2
+    },
+    {
+      "name": "kotlin",
+      "tier": 1,
+      "extensions": [
+        ".kt"
+      ],
+      "data_size_gb": 10,
+      "has_treesitter": true,
+      "benchmark_available": true,
+      "priority": 2
+    },
+    {
+      "name": "scala",
+      "tier": 1,
+      "extensions": [
+        ".scala"
+      ],
+      "data_size_gb": 10,
+      "has_treesitter": true,
+      "benchmark_available": true,
+      "priority": 2
+    },
+    {
+      "name": "ruby",
+      "tier": 1,
+      "extensions": [
+        ".rb"
+      ],
+      "data_size_gb": 10,
+      "has_treesitter": true,
+      "benchmark_available": true,
+      "priority": 2
+    },
+    {
+      "name": "php",
+      "tier": 1,
+      "extensions": [
+        ".php"
+      ],
+      "data_size_gb": 10,
+      "has_treesitter": true,
+      "benchmark_available": true,
+      "priority": 2
+    },
+    {
+      "name": "r",
+      "tier": 1,
+      "extensions": [
+        ".r",
+        ".R"
+      ],
+      "data_size_gb": 10,
+      "has_treesitter": true,
+      "benchmark_available": true,
+      "priority": 2
+    },
+    {
+      "name": "objective-c",
+      "tier": 4,
+      "extensions": [
+        ".m",
+        ".mm"
+      ],
+      "data_size_gb": 3,
+      "has_treesitter": true,
+      "benchmark_available": false,
+      "priority": 3
+    },
+    {
+      "name": "matlab",
+      "tier": 4,
+      "extensions": [
+        ".m"
+      ],
+      "data_size_gb": 3,
+      "has_treesitter": false,
+      "benchmark_available": false,
+      "priority": 3
+    },
+    {
+      "name": "scheme",
+      "tier": 4,
+      "extensions": [
+        ".scm"
+      ],
+      "data_size_gb": 1,
+      "has_treesitter": true,
+      "benchmark_available": false,
+      "priority": 3
+    },
+    {
+      "name": "lisp",
+      "tier": 4,
+      "extensions": [
+        ".lisp"
+      ],
+      "data_size_gb": 2,
+      "has_treesitter": true,
+      "benchmark_available": false,
+      "priority": 3
+    },
+    {
+      "name": "racket",
+      "tier": 4,
+      "extensions": [
+        ".rkt"
+      ],
+      "data_size_gb": 2,
+      "has_treesitter": true,
+      "benchmark_available": false,
+      "priority": 3
+    },
+    {
+      "name": "elm",
+      "tier": 4,
+      "extensions": [
+        ".elm"
+      ],
+      "data_size_gb": 2,
+      "has_treesitter": true,
+      "benchmark_available": false,
+      "priority": 3
+    },
+    {
+      "name": "cuda",
+      "tier": 4,
+      "extensions": [
+        ".cu"
+      ],
+      "data_size_gb": 2,
+      "has_treesitter": false,
+      "benchmark_available": false,
+      "priority": 3
+    },
+    {
+      "name": "groovy",
+      "tier": 4,
+      "extensions": [
+        ".groovy"
+      ],
+      "data_size_gb": 2,
+      "has_treesitter": true,
+      "benchmark_available": false,
+      "priority": 3
+    },
+    {
+      "name": "zig",
+      "tier": 3,
+      "extensions": [
+        ".zig"
+      ],
+      "data_size_gb": 2,
+      "has_treesitter": true,
+      "benchmark_available": false,
+      "priority": 3
+    },
+    {
+      "name": "nim",
+      "tier": 3,
+      "extensions": [
+        ".nim"
+      ],
+      "data_size_gb": 2,
+      "has_treesitter": true,
+      "benchmark_available": false,
+      "priority": 3
+    },
+    {
+      "name": "crystal",
+      "tier": 3,
+      "extensions": [
+        ".cr"
+      ],
+      "data_size_gb": 2,
+      "has_treesitter": true,
+      "benchmark_available": false,
+      "priority": 3
+    },
+    {
+      "name": "haskell",
+      "tier": 2,
+      "extensions": [
+        ".hs"
+      ],
+      "data_size_gb": 5,
+      "has_treesitter": true,
+      "benchmark_available": true,
+      "priority": 3
+    },
+    {
+      "name": "ocaml",
+      "tier": 2,
+      "extensions": [
+        ".ml"
+      ],
+      "data_size_gb": 5,
+      "has_treesitter": true,
+      "benchmark_available": true,
+      "priority": 3
+    },
+    {
+      "name": "fsharp",
+      "tier": 2,
+      "extensions": [
+        ".fs"
+      ],
+      "data_size_gb": 5,
+      "has_treesitter": true,
+      "benchmark_available": true,
+      "priority": 3
+    },
+    {
+      "name": "erlang",
+      "tier": 2,
+      "extensions": [
+        ".erl"
+      ],
+      "data_size_gb": 5,
+      "has_treesitter": true,
+      "benchmark_available": true,
+      "priority": 3
+    },
+    {
+      "name": "elixir",
+      "tier": 2,
+      "extensions": [
+        ".ex"
+      ],
+      "data_size_gb": 5,
+      "has_treesitter": true,
+      "benchmark_available": true,
+      "priority": 3
+    },
+    {
+      "name": "clojure",
+      "tier": 2,
+      "extensions": [
+        ".clj"
+      ],
+      "data_size_gb": 5,
+      "has_treesitter": true,
+      "benchmark_available": true,
+      "priority": 3
+    },
+    {
+      "name": "lua",
+      "tier": 2,
+      "extensions": [
+        ".lua"
+      ],
+      "data_size_gb": 5,
+      "has_treesitter": true,
+      "benchmark_available": true,
+      "priority": 3
+    },
+    {
+      "name": "perl",
+      "tier": 2,
+      "extensions": [
+        ".pl"
+      ],
+      "data_size_gb": 5,
+      "has_treesitter": true,
+      "benchmark_available": true,
+      "priority": 3
+    },
+    {
+      "name": "tcl",
+      "tier": 4,
+      "extensions": [
+        ".tcl"
+      ],
+      "data_size_gb": 1,
+      "has_treesitter": false,
+      "benchmark_available": false,
+      "priority": 4
+    },
+    {
+      "name": "awk",
+      "tier": 4,
+      "extensions": [
+        ".awk"
+      ],
+      "data_size_gb": 1,
+      "has_treesitter": false,
+      "benchmark_available": false,
+      "priority": 4
+    },
+    {
+      "name": "cobol",
+      "tier": 4,
+      "extensions": [
+        ".cob",
+        ".cbl"
+      ],
+      "data_size_gb": 2,
+      "has_treesitter": true,
+      "benchmark_available": false,
+      "priority": 4
+    },
+    {
+      "name": "vb",
+      "tier": 4,
+      "extensions": [
+        ".vb"
+      ],
+      "data_size_gb": 2,
+      "has_treesitter": false,
+      "benchmark_available": false,
+      "priority": 4
+    },
+    {
+      "name": "basic",
+      "tier": 4,
+      "extensions": [
+        ".bas"
+      ],
+      "data_size_gb": 1,
+      "has_treesitter": false,
+      "benchmark_available": false,
+      "priority": 4
+    },
+    {
+      "name": "verilog",
+      "tier": 4,
+      "extensions": [
+        ".v"
+      ],
+      "data_size_gb": 1,
+      "has_treesitter": false,
+      "benchmark_available": false,
+      "priority": 4
+    },
+    {
+      "name": "vhdl",
+      "tier": 4,
+      "extensions": [
+        ".vhd"
+      ],
+      "data_size_gb": 1,
+      "has_treesitter": false,
+      "benchmark_available": false,
+      "priority": 4
+    },
+    {
+      "name": "prolog",
+      "tier": 4,
+      "extensions": [
+        ".pl"
+      ],
+      "data_size_gb": 1,
+      "has_treesitter": false,
+      "benchmark_available": false,
+      "priority": 4
+    },
+    {
+      "name": "forth",
+      "tier": 4,
+      "extensions": [
+        ".fth"
+      ],
+      "data_size_gb": 1,
+      "has_treesitter": false,
+      "benchmark_available": false,
+      "priority": 4
+    },
+    {
+      "name": "coffeescript",
+      "tier": 4,
+      "extensions": [
+        ".coffee"
+      ],
+      "data_size_gb": 1,
+      "has_treesitter": false,
+      "benchmark_available": false,
+      "priority": 4
+    },
+    {
+      "name": "v",
+      "tier": 3,
+      "extensions": [
+        ".v"
+      ],
+      "data_size_gb": 2,
+      "has_treesitter": false,
+      "benchmark_available": false,
+      "priority": 4
+    },
+    {
+      "name": "odin",
+      "tier": 3,
+      "extensions": [
+        ".odin"
+      ],
+      "data_size_gb": 2,
+      "has_treesitter": false,
+      "benchmark_available": false,
+      "priority": 4
+    },
+    {
+      "name": "carbon",
+      "tier": 3,
+      "extensions": [
+        ".carbon"
+      ],
+      "data_size_gb": 2,
+      "has_treesitter": false,
+      "benchmark_available": false,
+      "priority": 4
+    },
+    {
+      "name": "mojo",
+      "tier": 3,
+      "extensions": [
+        ".mojo"
+      ],
+      "data_size_gb": 2,
+      "has_treesitter": false,
+      "benchmark_available": false,
+      "priority": 4
+    },
+    {
+      "name": "roc",
+      "tier": 3,
+      "extensions": [
+        ".roc"
+      ],
+      "data_size_gb": 2,
+      "has_treesitter": false,
+      "benchmark_available": false,
+      "priority": 4
+    },
+    {
+      "name": "fortran",
+      "tier": 2,
+      "extensions": [
+        ".f90",
+        ".f"
+      ],
+      "data_size_gb": 5,
+      "has_treesitter": false,
+      "benchmark_available": false,
+      "priority": 4
+    },
+    {
+      "name": "ada",
+      "tier": 2,
+      "extensions": [
+        ".ada"
+      ],
+      "data_size_gb": 5,
+      "has_treesitter": false,
+      "benchmark_available": false,
+      "priority": 4
+    },
+    {
+      "name": "pascal",
+      "tier": 2,
+      "extensions": [
+        ".pas"
+      ],
+      "data_size_gb": 5,
+      "has_treesitter": false,
+      "benchmark_available": false,
+      "priority": 4
+    }
+  ],
+  "stats": {
+    "total_languages": 60,
+    "total_data_gb": 269,
+    "languages_with_treesitter": 40,
+    "languages_with_benchmarks": 23
+  },
+  "version": "1.0"
+}

@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multi-Language Training Progress</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background: #f5f5f5; }
+        .header { background: #2c3e50; color: white; padding: 20px; border-radius: 5px; }
+        .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 15px; margin: 20px 0; }
+        .stat-card { background: white; padding: 20px; border-radius: 5px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+        .stat-value { font-size: 36px; font-weight: bold; color: #3498db; }
+        .stat-label { color: #7f8c8d; margin-top: 5px; }
+        .language-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
+        .lang-card { background: white; padding: 15px; border-radius: 5px; border-left: 4px solid #3498db; }
+        .lang-card.tier-1 { border-left-color: #27ae60; }
+        .lang-card.tier-2 { border-left-color: #f39c12; }
+        .lang-card.tier-3 { border-left-color: #e74c3c; }
+        .lang-card.tier-4 { border-left-color: #95a5a6; }
+        .progress-bar { height: 20px; background: #ecf0f1; border-radius: 10px; overflow: hidden; }
+        .progress-fill { height: 100%; background: #3498db; transition: width 0.3s; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>🚀 Multi-Language AI Training Dashboard</h1>
+        <p>Training AI on 60 programming languages</p>
+    </div>
+    
+    <div class="stats">
+        <div class="stat-card">
+            <div class="stat-value">60</div>
+            <div class="stat-label">Total Languages</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-value">269GB</div>
+            <div class="stat-label">Training Data</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-value">40</div>
+            <div class="stat-label">With Tree-sitter</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-value">23</div>
+            <div class="stat-label">With Benchmarks</div>
+        </div>
+    </div>
+    
+    <h2>Language Coverage</h2>
+    <div class="language-grid">
+
+        <div class="lang-card tier-1">
+            <strong>PYTHON</strong><br>
+            <small>Tier 1 | 10GB</small><br>
+            <small>✅ Parser</small>
+        </div>
+
+        <div class="lang-card tier-1">
+            <strong>JAVASCRIPT</strong><br>
+            <small>Tier 1 | 10GB</small><br>
+            <small>✅ Parser</small>
+        </div>
+
+        <div class="lang-card tier-1">
+            <strong>TYPESCRIPT</strong><br>
+            <small>Tier 1 | 10GB</small><br>
+            <small>✅ Parser</small>
+        </div>
+
+        <div class="lang-card tier-1">
+            <strong>JAVA</strong><br>
+            <small>Tier 1 | 10GB</small><br>
+            <small>✅ Parser</small>
+        </div>
+
+        <div class="lang-card tier-1">
+            <strong>CPP</strong><br>
+            <small>Tier 1 | 10GB</small><br>
+            <small>✅ Parser</small>
+        </div>
+
+        <div class="lang-card tier-1">
+            <strong>C</strong><br>
+            <small>Tier 1 | 10GB</small><br>
+            <small>✅ Parser</small>
+        </div>
+
+        <div class="lang-card tier-1">
+            <strong>CSHARP</strong><br>
+            <small>Tier 1 | 10GB</small><br>
+            <small>✅ Parser</small>
+        </div>
+
+        <div class="lang-card tier-1">
+            <strong>GO</strong><br>
+            <small>Tier 1 | 10GB</small><br>
+            <small>✅ Parser</small>
+        </div>
+
+        <div class="lang-card tier-1">
+            <strong>RUST</strong><br>
+            <small>Tier 1 | 10GB</small><br>
+            <small>✅ Parser</small>
+        </div>
+
+        <div class="lang-card tier-4">
+            <strong>DART</strong><br>
+            <small>Tier 4 | 3GB</small><br>
+            <small>✅ Parser</small>
+        </div>
+
+        <div class="lang-card tier-4">
+            <strong>HTML</strong><br>
+            <small>Tier 4 | 2GB</small><br>
+            <small>✅ Parser</small>
+        </div>
+
+        <div class="lang-card tier-4">
+            <strong>CSS</strong><br>
+            <small>Tier 4 | 2GB</small><br>
+            <small>✅ Parser</small>
+        </div>
+
+        <div class="lang-card tier-4">
+            <strong>BASH</strong><br>
+            <small>Tier 4 | 2GB</small><br>
+            <small>✅ Parser</small>
+        </div>
+
+        <div class="lang-card tier-4">
+            <strong>POWERSHELL</strong><br>
+            <small>Tier 4 | 2GB</small><br>
+            <small>⚠️ No parser</small>
+        </div>
+
+        <div class="lang-card tier-4">
+            <strong>SQL</strong><br>
+            <small>Tier 4 | 3GB</small><br>
+            <small>✅ Parser</small>
+        </div>
+
+        <div class="lang-card tier-4">
+            <strong>JULIA</strong><br>
+            <small>Tier 4 | 3GB</small><br>
+            <small>✅ Parser</small>
+        </div>
+
+        <div class="lang-card tier-4">
+            <strong>SOLIDITY</strong><br>
+            <small>Tier 4 | 2GB</small><br>
+            <small>✅ Parser</small>
+        </div>
+
+        <div class="lang-card tier-1">
+            <strong>SWIFT</strong><br>
+            <small>Tier 1 | 10GB</small><br>
+            <small>✅ Parser</small>
+        </div>
+
+        <div class="lang-card tier-1">
+            <strong>KOTLIN</strong><br>
+            <small>Tier 1 | 10GB</small><br>
+            <small>✅ Parser</small>
+        </div>
+
+        <div class="lang-card tier-1">
+            <strong>SCALA</strong><br>
+            <small>Tier 1 | 10GB</small><br>
+            <small>✅ Parser</small>
+        </div>
+
+        <div class="lang-card tier-1">
+            <strong>RUBY</strong><br>
+            <small>Tier 1 | 10GB</small><br>
+            <small>✅ Parser</small>
+        </div>
+
+        <div class="lang-card tier-1">
+            <strong>PHP</strong><br>
+            <small>Tier 1 | 10GB</small><br>
+            <small>✅ Parser</small>
+        </div>
+
+        <div class="lang-card tier-1">
+            <strong>R</strong><br>
+            <small>Tier 1 | 10GB</small><br>
+            <small>✅ Parser</small>
+        </div>
+
+        <div class="lang-card tier-4">
+            <strong>OBJECTIVE-C</strong><br>
+            <small>Tier 4 | 3GB</small><br>
+            <small>✅ Parser</small>
+        </div>
+
+        <div class="lang-card tier-4">
+            <strong>MATLAB</strong><br>
+            <small>Tier 4 | 3GB</small><br>
+            <small>⚠️ No parser</small>
+        </div>
+
+        <div class="lang-card tier-4">
+            <strong>SCHEME</strong><br>
+            <small>Tier 4 | 1GB</small><br>
+            <small>✅ Parser</small>
+        </div>
+
+        <div class="lang-card tier-4">
+            <strong>LISP</strong><br>
+            <small>Tier 4 | 2GB</small><br>
+            <small>✅ Parser</small>
+        </div>
+
+        <div class="lang-card tier-4">
+            <strong>RACKET</strong><br>
+            <small>Tier 4 | 2GB</small><br>
+            <small>✅ Parser</small>
+        </div>
+
+        <div class="lang-card tier-4">
+            <strong>ELM</strong><br>
+            <small>Tier 4 | 2GB</small><br>
+            <small>✅ Parser</small>
+        </div>
+
+        <div class="lang-card tier-4">
+            <strong>CUDA</strong><br>
+            <small>Tier 4 | 2GB</small><br>
+            <small>⚠️ No parser</small>
+        </div>
+
+        <div class="lang-card tier-4">
+            <strong>GROOVY</strong><br>
+            <small>Tier 4 | 2GB</small><br>
+            <small>✅ Parser</small>
+        </div>
+
+        <div class="lang-card tier-3">
+            <strong>ZIG</strong><br>
+            <small>Tier 3 | 2GB</small><br>
+            <small>✅ Parser</small>
+        </div>
+
+        <div class="lang-card tier-3">
+            <strong>NIM</strong><br>
+            <small>Tier 3 | 2GB</small><br>
+            <small>✅ Parser</small>
+        </div>
+
+        <div class="lang-card tier-3">
+            <strong>CRYSTAL</strong><br>
+            <small>Tier 3 | 2GB</small><br>
+            <small>✅ Parser</small>
+        </div>
+
+        <div class="lang-card tier-2">
+            <strong>HASKELL</strong><br>
+            <small>Tier 2 | 5GB</small><br>
+            <small>✅ Parser</small>
+        </div>
+
+        <div class="lang-card tier-2">
+            <strong>OCAML</strong><br>
+            <small>Tier 2 | 5GB</small><br>
+            <small>✅ Parser</small>
+        </div>
+
+        <div class="lang-card tier-2">
+            <strong>FSHARP</strong><br>
+            <small>Tier 2 | 5GB</small><br>
+            <small>✅ Parser</small>
+        </div>
+
+        <div class="lang-card tier-2">
+            <strong>ERLANG</strong><br>
+            <small>Tier 2 | 5GB</small><br>
+            <small>✅ Parser</small>
+        </div>
+
+        <div class="lang-card tier-2">
+            <strong>ELIXIR</strong><br>
+            <small>Tier 2 | 5GB</small><br>
+            <small>✅ Parser</small>
+        </div>
+
+        <div class="lang-card tier-2">
+            <strong>CLOJURE</strong><br>
+            <small>Tier 2 | 5GB</small><br>
+            <small>✅ Parser</small>
+        </div>
+
+        <div class="lang-card tier-2">
+            <strong>LUA</strong><br>
+            <small>Tier 2 | 5GB</small><br>
+            <small>✅ Parser</small>
+        </div>
+
+        <div class="lang-card tier-2">
+            <strong>PERL</strong><br>
+            <small>Tier 2 | 5GB</small><br>
+            <small>✅ Parser</small>
+        </div>
+
+        <div class="lang-card tier-4">
+            <strong>TCL</strong><br>
+            <small>Tier 4 | 1GB</small><br>
+            <small>⚠️ No parser</small>
+        </div>
+
+        <div class="lang-card tier-4">
+            <strong>AWK</strong><br>
+            <small>Tier 4 | 1GB</small><br>
+            <small>⚠️ No parser</small>
+        </div>
+
+        <div class="lang-card tier-4">
+            <strong>COBOL</strong><br>
+            <small>Tier 4 | 2GB</small><br>
+            <small>✅ Parser</small>
+        </div>
+
+        <div class="lang-card tier-4">
+            <strong>VB</strong><br>
+            <small>Tier 4 | 2GB</small><br>
+            <small>⚠️ No parser</small>
+        </div>
+
+        <div class="lang-card tier-4">
+            <strong>BASIC</strong><br>
+            <small>Tier 4 | 1GB</small><br>
+            <small>⚠️ No parser</small>
+        </div>
+
+        <div class="lang-card tier-4">
+            <strong>VERILOG</strong><br>
+            <small>Tier 4 | 1GB</small><br>
+            <small>⚠️ No parser</small>
+        </div>
+
+        <div class="lang-card tier-4">
+            <strong>VHDL</strong><br>
+            <small>Tier 4 | 1GB</small><br>
+            <small>⚠️ No parser</small>
+        </div>
+
+        <div class="lang-card tier-4">
+            <strong>PROLOG</strong><br>
+            <small>Tier 4 | 1GB</small><br>
+            <small>⚠️ No parser</small>
+        </div>
+
+        <div class="lang-card tier-4">
+            <strong>FORTH</strong><br>
+            <small>Tier 4 | 1GB</small><br>
+            <small>⚠️ No parser</small>
+        </div>
+
+        <div class="lang-card tier-4">
+            <strong>COFFEESCRIPT</strong><br>
+            <small>Tier 4 | 1GB</small><br>
+            <small>⚠️ No parser</small>
+        </div>
+
+        <div class="lang-card tier-3">
+            <strong>V</strong><br>
+            <small>Tier 3 | 2GB</small><br>
+            <small>⚠️ No parser</small>
+        </div>
+
+        <div class="lang-card tier-3">
+            <strong>ODIN</strong><br>
+            <small>Tier 3 | 2GB</small><br>
+            <small>⚠️ No parser</small>
+        </div>
+
+        <div class="lang-card tier-3">
+            <strong>CARBON</strong><br>
+            <small>Tier 3 | 2GB</small><br>
+            <small>⚠️ No parser</small>
+        </div>
+
+        <div class="lang-card tier-3">
+            <strong>MOJO</strong><br>
+            <small>Tier 3 | 2GB</small><br>
+            <small>⚠️ No parser</small>
+        </div>
+
+        <div class="lang-card tier-3">
+            <strong>ROC</strong><br>
+            <small>Tier 3 | 2GB</small><br>
+            <small>⚠️ No parser</small>
+        </div>
+
+        <div class="lang-card tier-2">
+            <strong>FORTRAN</strong><br>
+            <small>Tier 2 | 5GB</small><br>
+            <small>⚠️ No parser</small>
+        </div>
+
+        <div class="lang-card tier-2">
+            <strong>ADA</strong><br>
+            <small>Tier 2 | 5GB</small><br>
+            <small>⚠️ No parser</small>
+        </div>
+
+        <div class="lang-card tier-2">
+            <strong>PASCAL</strong><br>
+            <small>Tier 2 | 5GB</small><br>
+            <small>⚠️ No parser</small>
+        </div>
+
+    </div>
+</body>
+</html>
